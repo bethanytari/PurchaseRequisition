@@ -1,0 +1,2026 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns00000000001" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="124" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
+  <layouts>
+    <layout name="npnxnanbsnfns10110110001" font="Arial" controllayout="npnxnanbsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabnsnfns10110110001" font="Arial" controllayout="pxabnsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npxnabnsnfns10110110001" font="Arial" controllayout="npxnabnsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns10110110001" font="Arial" controllayout="npnxnanbnsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabnsnfns10110110000" font="Arial" controllayout="pxabnsnfns10110110000" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns00000000001" font="Arial" controllayout="npnxnanbnsnfns00000000001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns00000100001" font="Arial" controllayout="npnxnanbnsnfns00000100001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabnsnfns00000100001" font="Arial" controllayout="pxabnsnfns00000100001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabsnfns00000110001" font="Arial" controllayout="pxabsnfns00000110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabnsnfns00000110001" font="Arial" controllayout="pxabnsnfns00000110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns00000110001" font="Arial" controllayout="npnxnanbnsnfns00000110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npxnabnsnfns00000110001" font="Arial" controllayout="npxnabnsnfns00000110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pnxanbnsnfns00000100001" font="Arial" controllayout="pnxanbnsnfns00000100001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npxnabsnfns10110110001" font="Arial" controllayout="npxnabsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npxnabnsnfns00000100001" font="Arial" controllayout="npxnabnsnfns00000100001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="pxabsnfns10110110001" font="Arial" controllayout="pxabsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnabnsnfns10110110001" font="Arial" controllayout="npnxnabnsnfns10110110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns10111110001" font="Arial" controllayout="npnxnanbnsnfns10111110001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+    <layout name="npnxnanbnsnfns10111000001" font="Arial" controllayout="npnxnanbnsnfns10111000001" colorscheme="npnxnanbnsnfns00000000001" string_table="npnxnanbnsnfns00000000001" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="false">
+            <options>
+              <option name="title_text" value="PurchaseRequisitionsSimulation" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="true">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="glossary" value="true" group="linkright" />
+              <listitem name="customlink" value="true" group="linkright">
+                <properties>
+                  <property name="title" value="Navigation" />
+                  <property name="data" value="5rE7NBjQl9j" />
+                  <property name="ignoreSlideLock" value="true" />
+                </properties>
+              </listitem>
+              <listitem name="outline" value="true" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="elapsed" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="true" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="false" />
+          <option name="seekbar" value="true">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="true" />
+          <option name="replay" value="true" />
+          <option name="search" value="false" />
+          <option name="closed_captions" value="false">
+            <options>
+              <option name="font" value="Open Sans" />
+            </options>
+          </option>
+          <option name="settings" value="false" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icon" />
+          <option name="previous" value="icon" />
+          <option name="submit" value="icon" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10110110000">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00000000001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00000100001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000100001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabsnfns00000110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00000110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns00000110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pnxanbnsnfns00000100001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns00000100001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnabnsnfns10110110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10111110001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10111000001">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="npnxnanbnsnfns00000000001">
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x00D7FF" alpha="100" stop="0" />
+                <color rgb="0x00ABFF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+                <color rgb="0xFCCC2A" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xEAEAEA" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x909090" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x144674" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDBDBDB" alpha="100" stop="0" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x144674" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x144674" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x33CC00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0xDEDEDE" alpha="100" stop="0" />
+                <color rgb="0xE8E8E8" alpha="100" stop="128" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF6F6F6" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC4C4C4" alpha="100" stop="0" />
+                <color rgb="0xB2B2B2" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCBCBCB" alpha="100" stop="0" />
+                <color rgb="0xBABABA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x144674" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD9D9D9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA7A7A7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xADADAD" alpha="100" stop="0" />
+                <color rgb="0xFAFAFA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+                <color rgb="0xEEEEEE" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x144674" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC6C6C6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF9F9F9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE0E0E0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x002060" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA5A5A5" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD4D4D4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC8C8C8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBCBCBC" alpha="100" stop="0" />
+                <color rgb="0xBCBCBC" alpha="100" stop="128" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFF00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="npnxnanbnsnfns00000000001">
+      <string id="three_image_progress_audio">progress</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_camera_down">camera moved down</string>
+      <string id="three_image_camera_left">camera moved left</string>
+      <string id="three_image_camera_right">camera moved right</string>
+      <string id="three_image_camera_up">camera moved up</string>
+      <string id="three_image_interaction_free">free exploration mode</string>
+      <string id="three_image_interaction_guided">guided tour mode</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
+      <string id="three_image_label">label</string>
+      <string id="three_image_marker">marker</string>
+      <string id="three_image_items">items</string>
+      <string id="three_image_interaction_next">next</string>
+      <string id="three_image_pause_audio">pause audio</string>
+      <string id="three_image_pause_video">pause video</string>
+      <string id="three_image_play_audio">play audio</string>
+      <string id="three_image_play_video">play video</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="three_image_visited">visited</string>
+      <string id="three_image_of">of</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="three_image_item">item</string>
+      <string id="three_image_interaction_step">step</string>
+      <string id="three_image_tooltip">tooltip</string>
+      <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video volume</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="acc_enter_fullscreen">Enter full-screen mode</string>
+      <string id="acc_exit_fullscreen">Exit full-screen mode</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="acc_active">active</string>
+      <string id="alt_key">Alt</string>
+      <string id="check_include">Check to include</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="acc_closed_captions">Closed captions. Press the spacebar to toggle captions on and off.</string>
+      <string id="closed_captions_tip">Toggle captions</string>
+      <string id="continue">Continue</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="acc_playback_speed">playback speed</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="enter_key">Enter</string>
+      <string id="exit">Exit</string>
+      <string id="filter">Filter</string>
+      <string id="finish">FINISH</string>
+      <string id="acc_finish">finish</string>
+      <string id="definition">Definition</string>
+      <string id="acc_definition">definition</string>
+      <string id="glossary">Glossary</string>
+      <string id="terms">Terms</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="action">Action</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="next_shortcut">Next slide</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="previous_shortcut">Previous slide</string>
+      <string id="replay_shortcut">Replay slide</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="submit_shortcut">Submit slide</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="closedcaptions_shortcut">Toggle closed captions</string>
+      <string id="fullscreen_shortcut">Toggle full-screen mode</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="outline">Main Menu</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="mute_tip">Mute</string>
+      <string id="next">NEXT</string>
+      <string id="acc_next">next</string>
+      <string id="next_slide_tip">Next slide</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript">Notes</string>
+      <string id="bio">Bio</string>
+      <string id="more_info">More info</string>
+      <string id="closed_captions">Captions</string>
+      <string id="acc_pause">pause</string>
+      <string id="pause_tip">Pause</string>
+      <string id="acc_play">play</string>
+      <string id="play_tip">Play</string>
+      <string id="send_an_email">Send an email</string>
+      <string id="prev">PREV</string>
+      <string id="acc_previous">previous</string>
+      <string id="previous_slide_tip">Previous slide</string>
+      <string id="question_list">Question List</string>
+      <string id="replay_tip">Replay</string>
+      <string id="acc_replay">replay</string>
+      <string id="resources">Resources</string>
+      <string id="acc_resources">resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="acc_locked">locked</string>
+      <string id="acc_search_input">search</string>
+      <string id="search_toggle">Search</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="mobile_start">Start Course</string>
+      <string id="acc_visited">visited</string>
+      <string id="search">Search...</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="settings_tip">Settings</string>
+      <string id="shift_key">Shift</string>
+      <string id="acc_skipnavigation">Skip navigation. Press enter to return to the slide.</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="spacebar_key">Space</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="submitall">SUBMIT ALL</string>
+      <string id="acc_submitall">submit all</string>
+      <string id="submit">SUBMIT</string>
+      <string id="acc_submit">submit</string>
+      <string id="submit_tip">Submit</string>
+      <string id="unmute_tip">Unmute</string>
+      <string id="acc_volume">volume</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Arial">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.6NZu3IwBZpH" displaytext="Welcome" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6NZu3IwBZpH.6cKrai3xQPp" displaytext="Start" expand="false" type="slide" />
+            <slidelink slideid="_player.6NZu3IwBZpH.67C3t3sA3Rl" displaytext="Course Structure" expand="false" type="slide" />
+            <slidelink slideid="_player.6NZu3IwBZpH.69N5ZOMhMUi" displaytext="Process flow" expand="false" type="slide" />
+            <slidelink slideid="_player.6NZu3IwBZpH.6kTSbWTRTDN" displaytext="What&amp;apos;s New" expand="false" type="slide" />
+            <slidelink slideid="_player.6NZu3IwBZpH.5fLMLti2qn6" displaytext="Main Menu" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6iovJMJHuhA" displaytext="Getting Started" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6iovJMJHuhA.6OYRglyBvOj" displaytext="Getting Started Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6oDFCz1LL6k" displaytext="Identify Requisition or SCRAM" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.5o69TcdsQMy" displaytext="Identify Requisition Roles" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6r1l8wdKXVb" displaytext="Procurement Work Area" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.5hRMRmvPd2m" displaytext="Define Requisition Terms" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6P3nBbJNnUj" displaytext="GS Conclusion" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6fkns6TqDRG" displaytext="Requisition Redisplay" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6lqG3hYINl4" displaytext="Requisitions Work Area" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.5VqlBAbtJNW" displaytext="Try Procurement" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6cpxDxkd9UZ" displaytext="Try Purchase Requisitions" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.5lKkVqoJ6Yj" displaytext="Knowledge Check Getting Started" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.6A49Qb8G8Q6" displaytext="Hotspot" expand="false" type="slide" />
+            <slidelink slideid="_player.6iovJMJHuhA.5vcRMbKpiux" displaytext="Hotspot" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.62b2dI4GQr3" displaytext="Creating Requisitions" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.62b2dI4GQr3.6HvGvXn4YCJ" displaytext="Create Requisitions Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6r3RC1IGRuF" displaytext="2" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5qrYXP7c1d2" displaytext="3" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6KfLshLOcXB" displaytext="4" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6cR4TNyTXDC" displaytext="5" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6IJELs8c0jO" displaytext="6" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5Woeg02UnDn" displaytext="7" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6KjnVxIvkYB" displaytext="8" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6Nmyw8OncME" displaytext="9" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.66832nPy7a5" displaytext="10" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6mueVpMaDgd" displaytext="11" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6NXeG4eADic" displaytext="12" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6gXCH6fidD9" displaytext="13" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.690Wz8xRJA1" displaytext="14" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5kcMXVRiGtm" displaytext="15" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.62GFmmxrLI5" displaytext="16" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6BfVAaM2rTT" displaytext="17" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6KwYXv7NWb2" displaytext="18" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5sxK4cZ2lAf" displaytext="19" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6CAUePpLmgZ" displaytext="20" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5Z2BUneqnnU" displaytext="21" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5tVocYBVcen" displaytext="22" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6cDdAijCCHA" displaytext="23" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6a9NuLDBVDi" displaytext="24" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.63XqYY9JM2r" displaytext="25" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6L8RXFCDZl8" displaytext="26" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5cCAyNyRnJt" displaytext="27" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6EsuVFsdL9Q" displaytext="29" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.64m9UpxsFkD" displaytext="28" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6DFsW70bdtX" displaytext="30" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5i3VE7tfMcU" displaytext="31" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6LOlKExHLLw" displaytext="32" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5uzATFgKtZi" displaytext="32A" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5wEM8WEBi5T" displaytext="32A1" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.68YnKCItyGq" displaytext="32A2" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.66bYlr3F50v" displaytext="32A3" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6oy1DGgYae3" displaytext="32A4" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.640kKHtX0aV" displaytext="32A5" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5fV5c4uqocF" displaytext="32A6" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6pjUmRAbmUD" displaytext="32A7" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6WViJB3EsoN" displaytext="32A8" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6CDg0V7tLvR" displaytext="32A9" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6gNg3w7r6Mg" displaytext="32A10" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6UHipD6Fu7I" displaytext="32A11" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6lLwll1rxee" displaytext="32A12" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.66d0X7A1M1n" displaytext="32A13" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6N8PTiN7adx" displaytext="32A14" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6ej7NaL5MPr" displaytext="32A15" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6UitU5A7CGh" displaytext="32A16" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5sXFzr1Ddpz" displaytext="32A17" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6feTp87PnvV" displaytext="32A18" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6TUkqlKbpzH" displaytext="32A19" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6AZL9YgPO95" displaytext="32A20" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5WGvBjgA8Tt" displaytext="32A21" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6EJZeLc4Ceg" displaytext="32A22" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5awA8JEo2eI" displaytext="32A23" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6nXOUck29Dr" displaytext="32A24" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.61RE22KYCiQ" displaytext="32A25" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5iLtJdrvnBI" displaytext="32A26" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5ZNVvrljpEi" displaytext="32A27" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6pLo70pTNzJ" displaytext="32A28" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6ZGvCNnPjYK" displaytext="32A29" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5u98KDf9BAa" displaytext="32A30" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.62Ah4VbbdV5" displaytext="32A31" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6iLKalfS0oO" displaytext="32B" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5t0UQd1nUaW" displaytext="32B1" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5aNiSl5onmt" displaytext="32B2" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6PwPe27XnhS" displaytext="32B3" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6JnjQbxK8li" displaytext="32B4" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5r35919LJoU" displaytext="32B5" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6SxNRhn7cda" displaytext="32B6" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5Ven9bHwa2J" displaytext="32B7" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6l14xuhoAaO" displaytext="32B8" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5op6CwFak5h" displaytext="32B9" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6fxznZlYs2s" displaytext="32B10" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6rEyqzH2hwY" displaytext="32B11" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6kAGVlEyXOr" displaytext="32B12" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5yrTusgclzc" displaytext="32B13" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.69Z4t0wkWtA" displaytext="32B14" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6IB1swI1rch" displaytext="32B15" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6hyecW9Gpe9" displaytext="32B16" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5bFhDMhSf9F" displaytext="32B18" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5jS0rCGvvRX" displaytext="32B17" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6dezV72xOmD" displaytext="32B19" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6McT6TpHN9s" displaytext="32B20" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5XxoJJmeMS5" displaytext="32B21" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5sJBch7VvXU" displaytext="32B22" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6QyrhVe2AwQ" displaytext="32B23" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6DOXl4HsoOs" displaytext="32B24" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6Ddbjj269dO" displaytext="32B25" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5uEvAfzfQUW" displaytext="35" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.60YDrWMiA1d" displaytext="36" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6PRQzCxja8I" displaytext="37" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6BQ8ljelDLd" displaytext="38" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5tr1Hxmjoz6" displaytext="39" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6mw2mmZgDJ9" displaytext="40" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5poZ2hgQy6N" displaytext="41" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.650TrSvhODk" displaytext="42" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5pzxId0IS5H" displaytext="43" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6OTy90yVrKu" displaytext="44" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6pe417kfM68" displaytext="32B26" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6oV26bmOEzA" displaytext="32B27" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5op6CwFak5h" displaytext="32B9" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.60P9nHIRWBi" displaytext="32B28" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6Bqkta4A8Ps" displaytext="32B29" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5z5Q0ItkdAS" displaytext="32B30" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5o0DBHPDK1E" displaytext="32B28" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6I11MWdQTdj" displaytext="33" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5heauUGEKqD" displaytext="52" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.65IIC7o2p5R" displaytext="54" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5hefL6xutxW" displaytext="55" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6FSr3zAiivv" displaytext="56" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6qoOAdPWkho" displaytext="57" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.66t2aKDlj01" displaytext="58" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6Kv8znx5dpc" displaytext="59" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.63kSTC3HeHu" displaytext="60" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6iDqGqA7kbG" displaytext="61" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5xqJ2gExzeG" displaytext="62" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.68anaPbnIRb" displaytext="63" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.658SvFkk6XA" displaytext="64" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5tHAWuiG2OE" displaytext="65" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6FvSa82sbmk" displaytext="66" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5lv2KpXdHqt" displaytext="67A" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6HpBoYkokmQ" displaytext="67A1" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5tSNAhugaYv" displaytext="67A2" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6iFT88SWYYR" displaytext="67A3" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5YE2tj9ElxK" displaytext="67A4" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.662GArfyZwx" displaytext="67B" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5r3LHIQGXcZ" displaytext="67B1" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5WocmsxPTNU" displaytext="67B2" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6LO6sMsEmrK" displaytext="67B3" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6gRgd0UOFf5" displaytext="67B4" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6FlMeqlblWw" displaytext="67B5" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5d91UvPsCk0" displaytext="67B6" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6jcoNANNnL7" displaytext="67B7" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6rKKECzMhbF" displaytext="67B8" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.69NS0swgSPq" displaytext="68" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6NvIHUfZdoP" displaytext="69" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.67tlwQonGj9" displaytext="70" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.5oqSDb5hOkW" displaytext="71" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.65fU7TT10rC" displaytext="72" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6cDVaccLIE4" displaytext="73" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6NULWgRdNta" displaytext="74" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6B0rPkH9KpT" displaytext="75" expand="false" type="slide" />
+            <slidelink slideid="_player.62b2dI4GQr3.6ZWgMrN0gt0" displaytext="CreateReq Conclusion" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6JdJZiqKhQS" displaytext="Approve Requisitions" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6JdJZiqKhQS.5YwAKpVAeki" displaytext="Approve Requisitions Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6UBlhwtFA0U" displaytext="2" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6je3NHIgLjD" displaytext="3" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6qlogLWHrjp" displaytext="4" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6FevomNOdhe" displaytext="5" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.61rbKnhJqO9" displaytext="6" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6dCU2j5RmOm" displaytext="7" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5tgrzyfIWSi" displaytext="8" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6VmupS6BSOS" displaytext="9" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6eci6YxtyOq" displaytext="10" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5e48IbC0jE4" displaytext="11" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6DiIwm1cJLy" displaytext="5" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6kQ05eH10n6" displaytext="12" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5vlK0VhQSio" displaytext="13" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5tqztpGRdcm" displaytext="14" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.63sLgGsBshD" displaytext="15" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5qyawqNX8FZ" displaytext="16" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6egLFg8peUG" displaytext="17" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6iUSYXcGTNp" displaytext="18" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5dsfVVriNZ0" displaytext="19" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5iRkfgFaIyR" displaytext="20" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6KegMzFIGhV" displaytext="21" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5ZWlWnrYkFK" displaytext="22" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5z7CgLLNQrj" displaytext="23" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6CMq2n4X7Kp" displaytext="24" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5uaKJ1AkgqE" displaytext="25" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5iiqeiZWfX8" displaytext="26" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6CVe0RqXYLS" displaytext="27" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6SkQjo6w04z" displaytext="28" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6Jr60Q5LWOf" displaytext="29" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5j2Y9aYzX2e" displaytext="30" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.5r513Jnj5Aq" displaytext="31" expand="false" type="slide" />
+            <slidelink slideid="_player.6JdJZiqKhQS.6kjK1eadshF" displaytext="Approve Req Conclusion" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6D4My9DXtRn" displaytext="Manage Requisitions" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6D4My9DXtRn.5wBDMii8x0B" displaytext="Manage Req Lifecycle Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6oKJrZupfUp" displaytext="2" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6L7U1H05RMj" displaytext="3" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5Xo5c4w6vsP" displaytext="4" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6AXdU44JpKg" displaytext="5" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5bsH58pP2w7" displaytext="6" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6EQMjtEmrgP" displaytext="7" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.60jLShRUkYM" displaytext="8" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6cn5QIkrkEE" displaytext="9" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5klDvUTuXJ7" displaytext="10" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6dVcBb2Qnib" displaytext="11" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.62BcNxxwtfK" displaytext="12" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5vLbZ5PlmHh" displaytext="13" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5pCsdZpEqi2" displaytext="14" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5a0yiTVlYqF" displaytext="15" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6I5rc7rstuS" displaytext="16" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6S59D1U2Zp9" displaytext="17" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6Bq9fHSC8se" displaytext="18" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.61KaslslbD7" displaytext="19" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5bj48Wh0cP2" displaytext="20" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6CHJpSc0MLt" displaytext="21" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6DVLf0k5YTr" displaytext="22" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5qzdSpZvoCA" displaytext="23" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6jIWq8qCIt6" displaytext="24" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6Yf9wnoiuaD" displaytext="25" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5Y49hfkbc1u" displaytext="26" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6fYhEDggxmE" displaytext="27" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.675HLeny8ig" displaytext="28" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6EJGpUXhdpV" displaytext="29" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.64UYvYfv6Ng" displaytext="30" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5lvCnLXCj0r" displaytext="31" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6PMaAAnxvij" displaytext="32" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6bH4xTfxBFj" displaytext="33" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5wwxC74Xslk" displaytext="34" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6Jo9lQ4iAsA" displaytext="35" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.61xVFWa0ahj" displaytext="36" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5XaDzXkkaHa" displaytext="37" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.65I827acJII" displaytext="38" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6Hop2s4s0JH" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5cdzZnqEaeD" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5u1AuLDPnjE" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6VObQLFbnbi" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6lI7m47oQJ5" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6KkYAoEnCep" displaytext="Click and drag" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6J0IwGE00Gu" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5tUMv2kDQeU" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6r67OW9d3cq" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6M9atSC3mKQ" displaytext="Click the pane" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6dOC52W3ZFO" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6ZdUOacemYE" displaytext="Type bar" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6XOn30ntO5N" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5UmaNrkiEcX" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.69V4j5Pi9jY" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6qCb9ibu6aj" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6FWzh8w4XBk" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6EPaX6Xa4kx" displaytext="Type care" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6RwV5WXZHAM" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6UPQrxTFJiU" displaytext="Click " expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5VQJJM2S8bt" displaytext="39" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6SMeCscW57V" displaytext="40" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6d84h54mqOy" displaytext="41" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6euw0BVqd6m" displaytext="42" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6UosTgAlf6Q" displaytext="43" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6oWY6Zruelj" displaytext="44" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5VQQjRqRNmp" displaytext="45" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5ZVsgWdtPk3" displaytext="46" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6eHaJhGHEOt" displaytext="47" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6GaEKVyI2V3" displaytext="48" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6bLhuLYRjX5" displaytext="49" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.621SEoakPxU" displaytext="50" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5mvuPu0aRXA" displaytext="64" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6HNCt9YkRdl" displaytext="65" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5Wi8CqCcQVp" displaytext="66" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5g4QfMkvgDV" displaytext="67" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6G7eNxeruYX" displaytext="68" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6QaIn78gg28" displaytext="69" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5myrdNynshg" displaytext="70" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6SV3OocHEtx" displaytext="71" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.66Q6d0Q34B5" displaytext="72" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.64uuWAHJeMo" displaytext="73" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6ab14gCys4w" displaytext="74" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6cGhBXaDSUy" displaytext="75" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6RFJ0x8JANg" displaytext="76" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5yahWrpIeLa" displaytext="77" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.5yRsHNzE0nL" displaytext="78" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6qAX0sulfcT" displaytext="79" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6gu7ip3tFyZ" displaytext="80" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6iACvM5jN12" displaytext="81" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.66drq198EQH" displaytext="82" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6OZdEOpIqXF" displaytext="83" expand="false" type="slide" />
+            <slidelink slideid="_player.6D4My9DXtRn.6ZScOH0LfDu" displaytext="ManageReq Conclusion" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.68UyFFS8H2k" displaytext="My Receipts" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.68UyFFS8H2k.5zvmNxfLrIg" displaytext="My Receipt Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5hlD8eK9lS6" displaytext="2" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6BxdESoSLBS" displaytext="4" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5xkYj1I1EBA" displaytext="5" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5XyZQo7IrVh" displaytext="6" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6rn8rtUjnZt" displaytext="7" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5cQrOvNUDWz" displaytext="8" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6i2uN1z3ntU" displaytext="9" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6JK59LrHCCS" displaytext="10" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5bXytQobBdU" displaytext="11" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.65IUqDofwxT" displaytext="12" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5lqJDb5n350" displaytext="13" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5pdGUVGpzd4" displaytext="14" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.61aBmlmeN5c" displaytext="15" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5crMYEud3os" displaytext="16" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6i3RnWE0x8E" displaytext="17" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6NfqqhurJhu" displaytext="18" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.61gwsRx02ya" displaytext="19" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5yb2rDS7Ugg" displaytext="20" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6XZolI93WaH" displaytext="21" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6JxWKUo5RVp" displaytext="22" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.64gfzXN1yJr" displaytext="23" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5ozIEMmKSlN" displaytext="24" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.653ecL7dKUj" displaytext="25" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6BsSw4naA9z" displaytext="26" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5iKHhG4CRsD" displaytext="27" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6qZX84vLpHR" displaytext="28" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5oMBC8SCl5s" displaytext="29" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5lEiDrsoldV" displaytext="31" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5tSuW9HpoNi" displaytext="32" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5i7E2ang0Pb" displaytext="33" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5iUuBuqzhdY" displaytext="34" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5pkz3df7vw8" displaytext="35" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6RQ18QWkYda" displaytext="36" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6fXFuuzJjNE" displaytext="37" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6lfV3lLP2yN" displaytext="38" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5j813HqAPKl" displaytext="39" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5cq2kKHNbyx" displaytext="40" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5WWgAJGy3oU" displaytext="41" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6QHGMJN2IDH" displaytext="42" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6ofy12Dh485" displaytext="43" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5a21vuFzjbN" displaytext="44" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5gsHE3pWSAl" displaytext="45" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6SC9q6qrxGK" displaytext="46" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.6TCRIHeoAFf" displaytext="47" expand="false" type="slide" />
+            <slidelink slideid="_player.68UyFFS8H2k.5klrg8aRvkc" displaytext="My Receipts Conclusion" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6UtqgpCWpoL" displaytext="Conclusion" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6UtqgpCWpoL.65bDEKgEalc" displaytext="Summary" expand="false" type="slide" />
+            <slidelink slideid="_player.6UtqgpCWpoL.6N1yIjLOV6N" displaytext="Next Steps" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Arial' style='font-size: 11px;' size='11' color='#444444'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="story_content/external_files/Expenditure Types List.xlsx" image="story_content/6X1H3prQNkG.png" title="Expenditure Types List" />
+      <resource url="story_content/external_files/Task Name List.xlsx" image="story_content/6OeVF7cI9TD.png" title="Task Name List" />
+      <resource url="story_content/external_files/Requisitions DOA.pdf" image="story_content/6RxM8i1zYSI.png" title="Requisitions DOA" />
+    </resources>
+  </resource_data>
+  <transcript_data />
+  <glossary_data>
+    <terms>
+      <term title="Buyers">Buyers can edit purchase orders once they’re submitted.</term>
+      <term title="Delivery">Used for billable construction not done through InoApps.</term>
+      <term title="Expenditures">Expenditures are the type of cost posted to a task on a project. </term>
+      <term title="Preparer">Preparers can create a requisition 
+This role is a delegated task, not a role in Oracle
+</term>
+      <term title="Projects">Formerly referred to as Job Cards. Projects are how we manage our financials on our execution projects. These will be a make up of historical job cards and contains all the project data.</term>
+      <term title="Requester">Requesters can make a requests and create requisitions.</term>
+      <term title="SACW">Use for non billable construction (Ex: Professional Services, Overhead, Maintenance, Admin, etc).</term>
+      <term title="Supply Chain">Use for materials/ rentals not done through InoApps.</term>
+      <term title="Tasks">Tasks are attached to projects and where expenditures are raised. These are tied to SiteTracker and pull in Forecast and Actual dates accordingly.</term>
+    </terms>
+  </glossary_data>
+</bwFrame>
